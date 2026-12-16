@@ -5,7 +5,6 @@ maintainer_id="231018121"
 high_value_limit=550
 readonly max_int=9223372036854775807
 export LC_ALL=C
-CARD_NUMBER=4111-2222-3333-4444
 
 if [[ ! -d "$target_dir" ]]; then
     printf 'Error: directory does not exist: %s\n' "$target_dir" >&2
